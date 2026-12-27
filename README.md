@@ -1,96 +1,45 @@
-<h1 align="left">👋 About Me</h1>
+# Hi, I'm Ariel Freitas 👋
 
-<p align="left">
-  Hi, my name is <strong>Ariel Freitas</strong>. I am a <strong>29-year-old Mid-Level Full-Stack Developer</strong> currently working at a startup in the <strong>agribusiness (grain market)</strong> sector.
-</p>
+**Full-Stack Engineer (TypeScript) who likes solving problems and automating the boring parts with AI.**
+Based in Brazil, building web, mobile and LLM-powered products.
 
-<p align="left">
-  I work mainly with <strong>JavaScript</strong> and <strong>TypeScript</strong>, developing scalable <strong>web and mobile solutions</strong> focused on business operations, performance, and reliability.
-</p>
+## What I do
 
-<hr/>
+- Ship web and mobile apps with React, React Native, Angular, Node.js and NestJS
+- Put LLM features into production, with tool calling and prompt caching
+- Work on the path to production too: PostgreSQL, Docker, Cloud Run and CI/CD with GitHub Actions
+- Use AI agents in my daily development workflow, with guardrails
 
-<h2>💼 Professional Experience</h2>
+## Featured projects
 
-<ul>
-  <li>
-    Development and maintenance of an <strong>internal desktop system</strong> using
-    <strong>Angular, Express, and MongoDB</strong>, including:
-    <ul>
-      <li>CRM and ERP modules</li>
-      <li>Contract and logistics management</li>
-    </ul>
-  </li>
-  <li>
-    Mobile application development using <strong>React Native</strong> and <strong>NestJS</strong> with
-    <strong>PostgreSQL</strong>, focused on grain contract tracking and closing.
-  </li>
-  <li>
-    Systems built with <strong>microservices architecture</strong>, using:
-    <ul>
-      <li><strong>Docker</strong> for containerization</li>
-      <li><strong>Kubernetes</strong> for orchestration</li>
-    </ul>
-  </li>
-</ul>
+### 🧙 Bilbo: a personal assistant built around my second brain
+Voice and text assistant that manages my calendar and tasks and hands work to a team of AI agents.
+`TypeScript` `Fastify` `React PWA` `Electron` `Gemini (tool calling + live voice)` `Google Calendar & Tasks`
+*Private repository. Demo video coming soon.*
 
-<hr/>
+### 🧾 MF Zero: point of sale for small shops
+Checkout with stock control and barcode reading.
+`Node.js` `Express` `PostgreSQL` `React` `Vite` `Tailwind`
+[Live demo (front end only)](https://arielfsantos.github.io/mf-zero-demo/)
 
-<h2>🛠️ Skills & Technologies</h2>
+## Toolbox
 
-<h3>Hard Skills</h3>
-<ul>
-  <li>JavaScript (ES6+)</li>
-  <li>TypeScript</li>
-  <li>Angular</li>
-  <li>React Native</li>
-  <li>Node.js / Express</li>
-  <li>NestJS</li>
-  <li>MongoDB</li>
-  <li>PostgreSQL</li>
-  <li>Docker</li>
-  <li>Kubernetes</li>
-  <li>HTML5 & CSS3</li>
-</ul>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-<h3>Soft Skills</h3>
-<ul>
-  <li>Strong communication</li>
-  <li>Team collaboration</li>
-  <li>Fast learner</li>
-  <li>Adaptability to new processes and technologies</li>
-</ul>
+## What I'm learning
 
-<hr/>
+I learn by building, and I'm starting to share it: agents, automation and what actually works with AI in day-to-day development.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" height="30" />
-</div>
+## Let's talk
 
-<hr/>
-
-<h2 align="center">🤝 Connect with Me</h2>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/ariel-f-santos-dev/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:arielrari@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
-
-<hr/>
-
-
-<p align="center">
-  <strong>Thanks for visiting my profile! 🚀</strong>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ariel-f-santos-dev/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arielrari@gmail.com)
